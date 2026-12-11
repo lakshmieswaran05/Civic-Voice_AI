@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CivicVoice AI helps citizens prepare for an essential service journey.">
+  <title>CivicVoice AI | Citizen Service Navigator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="#"><span class="brand-icon">CV</span><span>CivicVoice AI<small>Your Voice. Your Service. Your Next Step.</small></span></a>
+  <span class="event">EY Techathon 7.0</span>
+</header>
+<main>
+  <section class="hero">
+    <p class="eyebrow">CHALLENGE I · AI FOR EVERY CITIZEN</p>
+    <h1>Essential services,<br><em>easier to understand.</em></h1>
+    <p class="hero-copy">A voice-first service navigator that helps citizens understand a service pathway, check missing documents and prepare a readiness summary.</p>
+    <div class="service-chip">Tamil Nadu Income Certificate · REV-103</div>
+  </section>
+
+  <section class="grid">
+    <article class="panel">
+      <div class="step">01 / YOUR REQUEST</div>
+      <h2>Tell us what you need</h2>
+      <p class="muted">Speak in Tamil or English, or type your request below.</p>
+      <label for="language">Voice language</label>
+      <select id="language"><option value="ta-IN">Tamil</option><option value="en-IN">English (India)</option></select>
+      <button class="btn btn-primary" id="micButton" type="button">🎙 Start voice input</button>
+      <p id="voiceStatus" class="hint" aria-live="polite">Voice input availability depends on your browser.</p>
+      <label for="requestText">Your message</label>
+      <textarea id="requestText" rows="3" placeholder="Example: Enakku income certificate venum"></textarea>
+      <button class="btn btn-dark" id="sendButton" type="button">Understand my request</button>
+      <div class="response" id="response" aria-live="polite">Vanakkam! Tell me which service you need.</div>
+    </article>
+
+    <article class="panel">
+      <div class="step">02 / DOCUMENT CHECK</div>
+      <h2>Your document checklist</h2>
+      <p class="muted">Tick the items you already have. Unticked items will be shown as not yet confirmed.</p>
+      <div id="checklist" class="checklist"></div>
+      <p class="notice">The checklist is for preparation only. Confirm the latest requirements with the official authority.</p>
+    </article>
+  </section>
+
+  <section class="panel report-panel">
+    <div class="step">03 / NEXT STEP</div>
+    <h2>Create your readiness summary</h2>
+    <p class="muted">Use demo details for the presentation. Do not enter Aadhaar, bank details, passwords or other sensitive information.</p>
+    <div class="form-grid">
+      <div><label for="applicant">Demo applicant name</label><input id="applicant" placeholder="Example: Demo Citizen"></div>
+      <div><label for="district">District</label><input id="district" placeholder="Example: Dindigul"></div>
+    </div>
+    <button class="btn btn-primary" id="createReport" type="button">Generate mock readiness report</button>
+    <div id="report" class="report" hidden></div>
+  </section>
+
+  <section class="disclaimer">
+    <strong>Important authority boundary</strong>
+    <p>CivicVoice AI is a navigator and facilitator only. It does not determine official eligibility, submit a government application, issue a certificate or guarantee approval. Unsupported or unclear cases must be referred to the relevant authority.</p>
+  </section>
+  <footer>
+    <span>CivicVoice AI · Prototype demonstration</span>
+    <a href="https://www.tnesevai.tn.gov.in/Citizen/Pages/FAQ.aspx" target="_blank" rel="noopener">Tamil Nadu e-Sevai source page ↗</a>
+  </footer>
+</main>
+<script src="data/service.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
